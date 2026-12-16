@@ -56,15 +56,3 @@ Never write it in the code.
 If `LABEL_COLUMN` is set, metrics are also computed
 (`outputs/weak_labels_output_metrics.csv`).
 
-## How it works
-
-1. The LLMs (Mistral, Llama, Qwen) are loaded **one at a time**, answer all prompts,
-   then are freed from memory; all responses are cached on disk.
-2. The LFs only read the cache, which makes them fast and reproducible.
-3. The `LabelModel` is trained with several seeds and the probabilities are averaged.
-
-## Known limitations
-
-- `lf_factcheck_phrasing` is highly predictive on this dataset: it should be discussed as a bias.
-- The claim-level LF relies on a closed-book LLM with no access to external sources
-  (hallucination risk).
