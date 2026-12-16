@@ -46,14 +46,14 @@ PLM_THRESHOLD = 0.70
 PLM_MAX_CHUNKS = 4           # long articles are split into 512-token chunks
 
 # --- Options ---
-ENABLE_CLAIMS = True         # claim-level LF (closed-book LLM, hallucination risk)
+ENABLE_CLAIMS = True         # claim-level LF 
 ENABLE_CLICKBAIT = True      # LLM LF: is the title clickbait?
-ENABLE_NLI = False           # NLI LF (only detects internal contradictions)
+ENABLE_NLI = False           # NLI LF 
 NLI_MODEL_NAME = "cross-encoder/nli-deberta-v3-base"
 MIN_FAKE_CLAIMS = 2          # number of FAKE claims needed to label the article FAKE
-ENABLED_LLM_LFS = None       # None = all; or a list of PROMPTS keys (ablations)
+ENABLED_LLM_LFS = None       # None = all
 
 # --- Label model ---
 SEEDS = [42, 52, 62, 72, 82, 92, 102]
-CONFIDENCE_THRESHOLD = 0.70  # threshold for the 'confident_only' sheet
+CONFIDENCE_THRESHOLD = 0.70  # threshold for the 'confident_only' snorkel
 CLASS_BALANCE = None         # e.g. [0.5, 0.5] if the class prevalence is known
