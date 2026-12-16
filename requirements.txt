@@ -1,0 +1,11 @@
+snorkel
+openpyxl
+pandas
+numpy
+scikit-learn
+tqdm
+torch
+transformers
+accelerate
+bitsandbytes
+huggingface_hub

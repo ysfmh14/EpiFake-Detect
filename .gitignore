@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+*.pkl
+*.xlsx
+*.csv
+data/
+outputs/
+.ipynb_checkpoints/
