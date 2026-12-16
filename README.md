@@ -1,4 +1,4 @@
-# Snorkel weak labeling: fake news in animal epidemiology
+# EpiFake-Detect: fake news detection in animal epidemiology
 
 A weak supervision pipeline (Snorkel) to detect misinformation in animal epidemiology
 articles (PADI-web Animal Health 2021 dataset). It combines labeling functions (LFs)
@@ -15,7 +15,7 @@ The label describes the veracity of the *reported claim*, not the quality of the
 ├── requirements.txt
 ├── data/                       # your input Excel file (git-ignored)
 ├── outputs/                    # results + LLM cache (git-ignored)
-└── weaklabel/
+└── EpiFake/
     ├── config.py               # ALL settings (files, models, options)
     ├── auth.py                 # Hugging Face authentication (token kept out of the code)
     ├── cache.py                # disk cache for LLM responses
@@ -43,7 +43,7 @@ Never write it in the code.
 
 ## Usage
 
-1. Put your file in `data/` and adjust `weaklabel/config.py`
+1. Put your file in `data/` and adjust `EpiFake/config.py`
    (`INPUT_FILE`, `TEXT_COLUMN`, `TITLE_COLUMN`, `LABEL_COLUMN`, `SAMPLE_SIZE`, ...).
 2. Run:
    ```bash
